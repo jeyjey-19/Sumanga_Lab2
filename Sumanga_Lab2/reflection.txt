@@ -1,8 +1,0 @@
-1. How did you use a class selector?
-I created a class selector named `.activity-card` in `style.css` and applied it to all three `<div>` blocks in the About section (the Coding Workshop, Technology Quiz, and Student Project Showcase). Using a single class selector allowed me to apply the exact same border, rounded corners, background color, padding, and spacing to all three activity cards at once without repeating CSS rules.
-
-2. Where did you use margin and padding, and how did their effects differ?
-I used both margin and padding on `.activity-card`, `.container`, and the table cells (`th, td`). Padding created inner space between the text content and the border of each element—for example, `padding: 20px` inside `.activity-card` and `padding: 12px 15px` inside the table cells prevented the text from touching the borders. Margin created outer space outside the border—such as `margin-bottom: 20px` separating the three activity cards from each other, and `margin: auto` centering the `.container` horizontally on the page.
-
-3. What problem did you encounter, and how did you fix it?
-When I added the background image (`images/cbc.jpg`) to the `#home` section, the bright areas of the photo made the text difficult to read. I solved this by placing a dark semi-transparent overlay (`rgba(15, 23, 42, 0.84)`) inside `.home-overlay` over the background image, which kept the photo visible while giving the heading and event details strong contrast.
